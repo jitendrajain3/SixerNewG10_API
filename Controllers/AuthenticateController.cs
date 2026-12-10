@@ -35,7 +35,7 @@ namespace BigBossClone.Controllers
                 login = JsonSerializer.Deserialize<LoginModel>(data);
 
                 if (!string.IsNullOrEmpty(login.UserName) && !string.IsNullOrEmpty(login.Password)
-                    && !string.IsNullOrEmpty(login.IpAddress) && !string.IsNullOrEmpty(login.UserType))
+                    && !string.IsNullOrEmpty(login.IpAddress))
                 {
                     var user = await AuthenticateUser(login);
                     if (user != null)
@@ -76,7 +76,8 @@ namespace BigBossClone.Controllers
             IActionResult response = Unauthorized();
             try
             {
-                if (!string.IsNullOrEmpty(login.UserName) && !string.IsNullOrEmpty(login.Password) && !string.IsNullOrEmpty(login.IpAddress))
+                if (!string.IsNullOrEmpty(login.UserName) && !string.IsNullOrEmpty(login.Password) 
+                    && !string.IsNullOrEmpty(login.IpAddress))
                 {
                     var user = await AuthenticateUser(login);
                     if (user != null)
@@ -199,17 +200,17 @@ namespace BigBossClone.Controllers
                 {
                     if (ds.Tables[0] != null)
                     {
-
                         dt = ds.Tables[0];
                         if (dt.Rows.Count > 0)
                         {
-                            if (dt.Rows[0]["UserType"].ToString() == login.UserType)
+                            //if (dt.Rows[0]["UserType"].ToString() == login.UserType)
+                            if(true)
                             {
                                 string IsActive = dt.Rows[0]["IsActive"].ToString();
                                 if (IsActive != "1")
                                 {
                                     string UserName = "";
-                                    switch (login.UserType.ToString().ToUpper())
+                                    switch (dt.Rows[0]["UserType"].ToString().ToUpper())
                                     {
                                         case "PL":
                                             UserName = "Client ";
@@ -236,7 +237,7 @@ namespace BigBossClone.Controllers
                                             UserName = "SOwner ";
                                             break;
                                         default:
-                                            UserName = login.UserType.ToString();
+                                            UserName = dt.Rows[0]["UserType"].ToString();
                                             break;
                                     }
                                     user.Status = ResponseStatus.Failed;
