@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SixerNewG10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8661cdd8179429cf991ebc269446394dd965faa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8667a53e762381e72dfb9e29a4cf36d62a1528e7")]
 [assembly: System.Reflection.AssemblyProductAttribute("SixerNewG10")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SixerNewG10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
