@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = SixerNewG10
-build_property.ProjectDir = D:\Alphonic Latest\Sixer1ExchPattern\SixerNewG10\
+build_property.ProjectDir = D:\Alphonic Latest\Sixer1ExchPattern\SixerNewG10\SixerNewG10_API\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false

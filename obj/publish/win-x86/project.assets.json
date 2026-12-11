@@ -10331,11 +10331,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "projectUniqueName": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "projectName": "SixerNewG10",
-      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "packagesPath": "C:\\Users\\Raj\\.nuget\\packages\\",
-      "outputPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\obj\\publish\\win-x86\\",
+      "outputPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\obj\\publish\\win-x86\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

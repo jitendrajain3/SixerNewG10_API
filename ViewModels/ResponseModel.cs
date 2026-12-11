@@ -531,6 +531,7 @@ namespace BigBossClone.ViewModels
         public string SessionId { get; set; }
         public string CompanyShare { get; set; } // use as MasterShare-SelfShare
         public string CommType { get; set; }
+        public string UserType { get; set; }
         public string CasinoPlayStatus { get; set; }
 
     }

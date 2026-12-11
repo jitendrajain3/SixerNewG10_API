@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ZYKPbqRFjAo=",
+  "dgSpecHash": "KRAv1GioUGI=",
   "success": true,
-  "projectFilePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+  "projectFilePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Raj\\.nuget\\packages\\entityframework\\6.4.4\\entityframework.6.4.4.nupkg.sha512",
     "C:\\Users\\Raj\\.nuget\\packages\\humanizer.core\\2.8.26\\humanizer.core.2.8.26.nupkg.sha512",
@@ -170,9 +170,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'Microsoft.AspNetCore.Authentication.JwtBearer' 3.1.5 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-q7cg-43mg-qp69",
-      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "filePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "libraryId": "Microsoft.AspNetCore.Authentication.JwtBearer",
       "targetGraphs": [
         "netcoreapp3.1",
@@ -183,9 +183,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'System.Data.SqlClient' 4.8.3 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-8g2p-5pqh-5jmc",
-      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "filePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "libraryId": "System.Data.SqlClient",
       "targetGraphs": [
         "netcoreapp3.1",
@@ -196,9 +196,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'System.Data.SqlClient' 4.8.3 has a known high severity vulnerability, https://github.com/advisories/GHSA-98g6-xh36-x2p7",
-      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "projectPath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10.csproj",
+      "filePath": "D:\\Alphonic Latest\\Sixer1ExchPattern\\SixerNewG10\\SixerNewG10_API\\SixerNewG10.csproj",
       "libraryId": "System.Data.SqlClient",
       "targetGraphs": [
         "netcoreapp3.1",
